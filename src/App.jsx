@@ -11,11 +11,8 @@ function App() {
 
   function handleCalcularNota(e, pai, map) {
     e.preventDefault()
-    const mapConvertido = parseFloat(map.replace(",", "."))
-    const paiConvertido = parseFloat(pai.replace(",", "."))
-
-    console.log(paiConvertido)
-    console.log(mapConvertido)
+    const paiConvertido = parseFloat(pai)
+    const mapConvertido = parseFloat(map)
 
     if (isNaN(paiConvertido) || isNaN(mapConvertido)) {
       setNota(null)
