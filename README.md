@@ -21,3 +21,7 @@ Acessando o site da [Calculadora de Nota](https://minhanotaimpacta.netlify.app)
 - Alternar entre MAP para AP1 e AP2
 - Salvar histórico de calculos
 - Adicionar nome da matéria nos calculos para salvar
+
+## Desenvolvimento
+
+Desenvolvido pelo estudante de S.I **Gabriel Macedo**, com muito entusiasmo em cada linha de codigo
