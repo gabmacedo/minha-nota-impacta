@@ -11,8 +11,8 @@ function App() {
 
   function handleCalcularNota(e, pai, map) {
     e.preventDefault()
-    const paiConvertido = parseFloat(pai)
-    const mapConvertido = parseFloat(map)
+    const paiConvertido = parseFloat(pai.replace(",", "."))
+    const mapConvertido = parseFloat(map.replace(",", "."))
 
     if (isNaN(paiConvertido) || isNaN(mapConvertido)) {
       setNota(null)
@@ -27,7 +27,7 @@ function App() {
   return (
     <div className="w-full min-h-screen flex justify-center font-inter flex-col items-center px-4 py-8">
       <header className="text-center max-w-xl">
-        <div className="inline-flex text-blue-600 font-medium gap-2 items-center justify-center bg-blue-200 py-1.5 px-4 rounded-full text-xs sm:text-sm mb-4">
+        <div className="inline-flex text-blue-600 font-medium gap-2 items-center justify-center bg-blue-200 py-1.5 px-4 rounded-full text-xs sm:text-sm mb-4 cursor-pointer">
           <Zap size={18} />
           <span>Descubra de forma rápida!</span>
         </div>
